@@ -36,11 +36,11 @@
     "@inertiajs/vue3": "^3.7.1",
     "@openvue/themes": "^1.0.0",
     "openvue": "^1.0.0",
-    "sass-embedded": "^1.105.0",
+    "sass-embedded": "^2.2.0",
     "vue": "^3.5.43"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
+    "@biomejs/biome": "2.6.11",
     "@inertiajs/vue3": "^3.7.1",
     "@openvue/themes": "^1.0.0",
     "@vitejs/plugin-vue": "^6.0.9",
@@ -48,7 +48,7 @@
     "@vue/tsconfig": "^0.9.1",
     "happy-dom": "^21.0.4",
     "openvue": "^1.0.0",
-    "sass-embedded": "^1.105.0",
+    "sass-embedded": "^2.2.0",
     "typescript": "~6.0.3",
     "vite": "^8.3.0",
     "vitest": "^5.0.1",
